@@ -1,0 +1,8 @@
+name: RandomTPPlugin
+version: '1.0-SNAPSHOT'
+main: org.jonojola.randomTPPlugin.RandomTPPlugin
+api-version: '1.21'
+commands:
+  randomtp:
+    description: Teleports you to a random location.
+    usage: /<command>
